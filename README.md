@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Admin login
+
+Set `MONGODB_URI`, `JWT_SECRET`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` in `.env`. Use an admin password with at least 12 characters. Create the admin account with:
+
+```bash
+npm run seed:admin
+```
+
+If that admin account already exists and you need to change its password to the value in `.env`, run:
+
+```bash
+npm run seed:admin -- --reset
+```
+
+Then start the app with `npm run dev` and open `http://localhost:3000/admin`.
+
 ## Getting Started
 
 First, run the development server:
